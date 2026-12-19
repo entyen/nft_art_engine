@@ -1,3 +1,5 @@
+> **About this fork:** This repository is a modified copy of [HashLips Art Engine](https://github.com/HashLips/hashlips_art_engine). The original project and its documentation are credited below.
+
 # Welcome to HashLips 👄
 
 ![](https://github.com/HashLips/hashlips_art_engine/blob/main/logo.png)
